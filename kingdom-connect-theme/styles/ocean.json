@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Ocean (Modern Blue)",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "color": "#ffffff",
+          "name": "Base",
+          "slug": "base"
+        },
+        {
+          "color": "#1e293b",
+          "name": "Contrast",
+          "slug": "contrast"
+        },
+        {
+          "color": "#0ea5e9",
+          "name": "Primary (Sky Blue)",
+          "slug": "primary"
+        },
+        {
+          "color": "#0f172a",
+          "name": "Secondary (Deep Navy)",
+          "slug": "secondary"
+        },
+        {
+          "color": "#f1f5f9",
+          "name": "Tertiary (Light Mist)",
+          "slug": "tertiary"
+        }
+      ]
+    }
+  }
+}

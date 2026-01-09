@@ -1,0 +1,23 @@
+.idea/
+node_modules/
+.sass-cache/
+build/**
+# Only ignore root-level assets directory (build output), not module assets (source files)
+/assets/
+hello-elementor/
+elementor-hello-theme/
+log/
+vendor/
+.DS_Store
+.project
+Thumbs.db
+*.log
+*.map
+yarn.lock
+*.zip
+.npmrc
+.env
+tmp/
+.phpunit.result.cache
+test-results/
+!tests/phpunit/hello-elementor

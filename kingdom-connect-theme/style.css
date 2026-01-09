@@ -1,0 +1,20 @@
+/*
+Theme Name: Koinonia Link
+Theme URI: https://landtechwebdesigns.com/koinonia-link
+Author: Randy Breland (Land Tech Web Designs)
+Author URI: https://landtechwebdesigns.com
+Description: A beautiful, modern WordPress theme designed specifically for churches of all sizes. Features 10+ professional color schemes, customizable headers and footers, horizontal/vertical menu options, and seamless integration with Kingdom Connect plugin, Elementor, and Gutenberg.
+Version: 1.0.0
+Requires at least: 5.8
+Tested up to: 6.4
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: koinonia-link
+Tags: church, religion, blog, custom-menu, custom-logo, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks, elementor, gutenberg, one-column, two-columns, three-columns, left-sidebar, right-sidebar, custom-header, custom-background, custom-colors, footer-widgets, full-width-template, theme-options
+
+Koinonia Link is a modern, beautiful WordPress theme designed specifically for churches.
+It works seamlessly with the Kingdom Connect plugin and supports Elementor and Gutenberg.
+*/
+
+/* Base Styles - Main styles are in assets/css/style.css */

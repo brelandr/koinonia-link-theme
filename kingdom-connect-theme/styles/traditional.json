@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Traditional Church",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "color": "#ffffff",
+          "name": "Base",
+          "slug": "base"
+        },
+        {
+          "color": "#1a1a1a",
+          "name": "Contrast",
+          "slug": "contrast"
+        },
+        {
+          "color": "#7D1316",
+          "name": "Primary (Burgundy)",
+          "slug": "primary"
+        },
+        {
+          "color": "#C5A059",
+          "name": "Secondary (Gold)",
+          "slug": "secondary"
+        },
+        {
+          "color": "#f4f1ea",
+          "name": "Tertiary (Cream)",
+          "slug": "tertiary"
+        }
+      ]
+    }
+  }
+}
